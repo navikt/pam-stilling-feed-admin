@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     application
 }
 
@@ -41,7 +41,7 @@ dependencies {
     testImplementation(kotlin("test"))
     testImplementation("it.skrape:skrapeit:1.2.2")
     testImplementation("org.assertj:assertj-core:4.0.0-M1")
-    testImplementation("io.mockk:mockk:1.14.12")
+    testImplementation("io.mockk:mockk:1.14.13")
 }
 
 val skrapeitKompatibelCoroutinesVersjon = "1.6.4"
