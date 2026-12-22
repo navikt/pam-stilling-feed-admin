@@ -17,7 +17,7 @@ tasks.test {
 
 val javalinVersion = "7.3.0"
 val micrometerVersion = "1.18.0"
-val jacksonVersion = "2.23.0"
+val jacksonVersion = "2.23.1"
 
 dependencies {
     implementation("io.javalin:javalin:$javalinVersion")
