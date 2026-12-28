@@ -16,7 +16,7 @@ tasks.test {
 }
 
 val javalinVersion = "7.3.0"
-val micrometerVersion = "1.18.0"
+val micrometerVersion = "1.18.1"
 val jacksonVersion = "2.23.1"
 
 dependencies {
@@ -28,7 +28,7 @@ dependencies {
     implementation("io.micrometer:micrometer-core:$micrometerVersion")
     implementation("io.micrometer:micrometer-registry-prometheus:$micrometerVersion")
 
-    implementation("ch.qos.logback:logback-classic:1.6.8")
+    implementation("ch.qos.logback:logback-classic:1.6.10")
     implementation("net.logstash.logback:logstash-logback-encoder:9.0")
     implementation("com.papertrailapp:logback-syslog4j:1.0.0")
     implementation("org.codehaus.janino:janino:3.1.12")
